@@ -1,0 +1,5 @@
+gallery,full_ms,partial_ms,speedup,same
+1000,8.6,0.7,12.71,True
+10000,18.3,6.6,2.79,True
+50000,101.5,41.1,2.47,True
+100000,237.8,96.1,2.47,True
