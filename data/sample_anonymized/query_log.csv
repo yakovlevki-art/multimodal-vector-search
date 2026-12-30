@@ -1,0 +1,10 @@
+id,time,user,query,rank,score,latency_ms
+101,2026-12-28 09:00,USER_89f1881a,dog running on the beach,1,0.312,18.4
+102,2026-12-28 09:00,USER_89f1881a,two children playing football,3,0.287,17.9
+103,2026-12-28 10:00,USER_96ed0916,red car near [EMAIL] house,2,0.291,-5.0
+104,2026-12-28 10:00,USER_96ed0916,man climbing a rock,1,1.274,19.2
+105,2026-12-28 11:00,USER_f00f823c,woman reading a book,7,0.244,18.8
+105,2026-12-28 11:00,USER_f00f823c,girl with a yellow umbrella,2,0.301,18.1
+106,2026-12-28 12:00,USER_96ed0916,boat on the lake,0,0.298,17.5
+107,2026-12-28 13:00,USER_89f1881a,,4,0.263,18.0
+108,2026-12-28 13:00,USER_f00f823c,cat sleeping on a sofa,1,0.335,18.6
