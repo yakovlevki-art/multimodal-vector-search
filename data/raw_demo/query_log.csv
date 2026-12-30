@@ -1,0 +1,10 @@
+id,time,user,user_name,ip,query,rank,score,latency_ms
+101,2026-12-28 09:14:22,olena@example.com,Олена Тест,192.0.2.14,dog running on the beach,1,0.312,18.4
+102,2026-12-28 09:15:03,olena@example.com,Олена Тест,192.0.2.14,two children playing football,3,0.287,17.9
+103,2026-12-28 10:02:41,petro@example.com,Петро Тест,192.0.2.27,red car near petro@example.com house,2,0.291,-5.0
+104,2026-12-28 10:07:19,petro@example.com,Петро Тест,192.0.2.27,man climbing a rock,1,1.274,19.2
+105,2026-12-28 11:30:55,ira@example.com,Іра Тест,198.51.100.8,woman reading a book,7,0.244,18.8
+105,2026-12-28 11:31:10,ira@example.com,Іра Тест,198.51.100.8,girl with a yellow umbrella,2,0.301,18.1
+106,2026-12-28 12:45:37,petro@example.com,Петро Тест,192.0.2.27,boat on the lake,0,0.298,17.5
+107,2026-12-28 13:20:08,olena@example.com,Олена Тест,192.0.2.14,,4,0.263,18.0
+108,2026-12-28 13:22:46,ira@example.com,Іра Тест,198.51.100.8,cat sleeping on a sofa,1,0.335,18.6
